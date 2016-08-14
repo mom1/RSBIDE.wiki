@@ -1,7 +1,5 @@
 # RSBIDE
 
-*[English version of the documentation](readme.md)*
-
 Этот плагин добавляет IDE-шные функции для RS-Balance 3 в Sublime Text 3
 
 ![SublimeRStyle](https://raw.github.com/mom1/RSBIDE/master/screenshot/SublimeRStyle.jpg)
